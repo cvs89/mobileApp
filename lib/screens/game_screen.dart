@@ -111,8 +111,9 @@ class _GameScreenState extends State<GameScreen>
         .toList();
 
     final screenHeight = MediaQuery.of(context).size.height;
-    final fallPosition =
-        (_fallAnimation.value * (screenHeight * 0.45)).clamp(0, screenHeight);
+    final double fallPosition = (_fallAnimation.value * (screenHeight * 0.45))
+        .clamp(0.0, screenHeight)
+        .toDouble();
 
     return Scaffold(
       appBar: AppBar(
